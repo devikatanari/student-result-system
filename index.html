@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Result System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Student Result Management</h1>
+
+<input type="text" id="name" placeholder="Student Name">
+<input type="number" id="marks1" placeholder="Subject 1">
+<input type="number" id="marks2" placeholder="Subject 2">
+<input type="number" id="marks3" placeholder="Subject 3">
+
+<button onclick="addStudent()">Add Result</button>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Total</th>
+            <th>Percentage</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
